@@ -37,7 +37,7 @@ All of these strengthen your resumé, give you experience, and set you apart fro
 
 ## Search & Apply Smarter
 
-Use curated internship repositories like [PittCSC's GitHub list](https://github.com/pittcsc/Summer2025-Internships), job boards like [LinkedIn Jobs](https://linkedin.com/jobs), [Wellfound](https://wellfound.com/), and [Indeed](https://www.indeed.com/) to discover roles you may not hear about otherwise.
+Use curated internship repositories like [PittCSC's GitHub list](https://github.com/pittcsc/Summer2025-Internships), Canada-specific boards like [Hanzilla Jobs](https://jobs.hanzilla.co/internships/) for internships, co-ops, and new-grad roles across Canadian cities, and job boards like [LinkedIn Jobs](https://linkedin.com/jobs), [Wellfound](https://wellfound.com/), and [Indeed](https://www.indeed.com/) to discover roles you may not hear about otherwise.
 
 If you can get a **referral**, that’s a huge plus. LinkedIn is a great place to reach out. But even without one, you can stand out with a strong, tailored cover letter.
 
